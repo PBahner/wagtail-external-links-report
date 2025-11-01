@@ -1,0 +1,1 @@
+default_app_config = "wagtail_external_links_report.apps.WagtailExternalLinksConfig"

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wagtail-external-links-report"
+version = "0.1.0"
+authors = [
+  { name="Timo Klinge", email="kl.timo@outlook.de" },
+]
+description = "This package adds a report to your wagtail app that lists all external urls you have used on your pages."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+dependencies = [
+    "beautifulsoup4~=4.12.3",
+    "wagtail~=7.1",
+]
+
+[project.urls]
+Repository = "https://github.com/PBahner/wagtail-external-links-report"

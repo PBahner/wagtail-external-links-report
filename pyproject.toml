@@ -18,7 +18,7 @@ classifiers = [
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
 dependencies = [
-    "beautifulsoup4~=4.12.3",
+    "beautifulsoup4>=4.12.3,<5",
     "wagtail~=7.1",
 ]
 

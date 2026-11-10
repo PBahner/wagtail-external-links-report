@@ -14,12 +14,14 @@ requires-python = ">=3.9"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
+    "Framework :: Django",
+    "Framework :: Wagtail",
 ]
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
 dependencies = [
     "beautifulsoup4>=4.12.3,<5",
-    "wagtail~=7.1",
+    "wagtail>=7.1",
 ]
 
 [project.urls]

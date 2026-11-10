@@ -6,7 +6,7 @@ from wagtail_external_links_report.utils import LinkExtractor
 
 class ExternalLinksReportView(PageReportView):
     results_template_name = "wagtail_external_links_report/external_links_report_results.html"
-    page_title = "used links"
+    page_title = "Used links"
 
     def get_queryset(self):
         pages = Page.objects.live().specific()
